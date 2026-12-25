@@ -1,0 +1,34 @@
+Prayer Times v7.0.0 · Qur’an reading
+
+Section (ruku') and juz' boundaries
+  Source: Tanzil Quran Metadata (quran-data.js, version 1.0), https://tanzil.net/res/text/metadata/
+  License: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/).
+  Copyright (C) 2008-2009 Tanzil.info (now tanzil.net).
+  Used at build time by scripts/build-passages.mjs (copy in scripts/data/)
+  to split the 556 ruku' sections into reading passages (passages.json).
+  Passages never cross a juz' boundary.
+
+English translation
+  Source: Dr. Mustafa Khattab, "The Clear Quran®", Furqaan Institute of Quranic Education.
+  Copyright: © Dr. Mustafa Khattab / Furqaan Institute of Quranic Education. All rights reserved.
+  Credit: "The Clear Quran® by Dr. Mustafa Khattab". The verse text is stored without changes.
+  Text: Quranpedia.net translation book 13661 (https://quranpedia.net/translation-books/13661.json), dump version 2026-12-25, verse-by-verse.
+  SHA-256 of the stored verse text: 0a8e5b0bf035e091ff8708aa49d6825c00a1bc447e8b6aa32eb996b5cee0ca57.
+
+Bengali translation
+  Source: Dr. Abu Bakr Muhammad Zakaria, version 1738582458.
+  Publisher: QuranEnc.com (QUL resource 489).
+  License: QuranEnc terms and conditions for republishing translations:
+    1. No modification, addition, or deletion of the content.
+    2. Clearly refer to the publisher and the source (QuranEnc.com).
+    3. Mention the version number when republishing (1738582458).
+    5. Notify the source (QuranEnc.com) of any note on the translation.
+    6. Update the translation to the latest version issued from the source.
+    7. No inappropriate advertisements when displaying the translation.
+  Text: QuranEnc API (https://quranenc.com/en/browse/bengali_zakaria).
+  SHA-256 of the stored verse text: 4bc0ed88323aea4ed04b99db30a6c12883197e4c47fa89f1377ac951a15b082e.
+
+Section subjects are app metadata. Reading progress keeps 2,739 stable passage IDs.
+The Bengali edition is stored without publisher footnotes. The footnote reference markers are removed from the verse text.
+
+The extractor keeps verse text only. Normalized spaces require editorial review.
